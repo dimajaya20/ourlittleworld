@@ -7,7 +7,7 @@
 // Example: 15 February 2025
 // JavaScript months: January = 0, February = 1, etc.
 
-const relationshipStartDate = new Date(2024, 3, 22);
+const relationshipStartDate = new Date(2025, 3, 22);
 
 
 // SEVEN MEMORY CAPTIONS
