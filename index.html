@@ -1,0 +1,561 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fff8f6">
+
+    <title>Our Little World | 2027 ♡</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Dancing+Script:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div id="floating-hearts"></div>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <a href="#home" class="logo">our little world ♡</a>
+
+        <div class="nav-links">
+            <a href="#our-story">Our story</a>
+            <a href="#counter">Time together</a>
+            <a href="#memories">Memories</a>
+            <a href="#letters">Letters</a>
+            <a href="#newyear">2027</a>
+        </div>
+    </nav>
+
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="eyebrow">A LITTLE SURPRISE FOR MY FAVOURITE PERSON</span>
+
+            <h1>
+                Hey, my favourite<br>
+                <span>human...</span>
+            </h1>
+
+            <p>
+                I made something little for you.
+
+                A little collection of us,
+                our story, our memories
+                and everything I wish to keep close.
+            </p>
+
+            <button class="primary-btn" onclick="startJourney()">
+                Open your little surprise ♡
+            </button>
+
+            <div class="hero-bottom">
+                MADE WITH LOVE · JUST FOR YOU
+            </div>
+
+        </div>
+
+        <div class="hero-decoration">♡</div>
+
+    </section>
+
+
+    <!-- INTRO -->
+    <section class="intro section">
+
+        <span class="eyebrow">A NOTE FROM ME</span>
+
+        <h2>Dear my favourite person,</h2>
+
+        <p class="intro-text">
+            I wanted to make something special for us.
+
+            We might not have hundreds of photographs
+            or countless memories to fill every page.
+
+            But even the smallest moments mean something.
+
+            So here's a little place for our story,
+            for the moments we already have
+            and all the beautiful ones
+            we haven't experienced yet.
+
+            Welcome to our little world. ♡
+        </p>
+
+        <div class="divider-decoration">✿ ───── ♡ ───── ✿</div>
+
+    </section>
+
+
+    <!-- OUR STORY -->
+    <section class="story-section section" id="our-story">
+
+        <span class="eyebrow">CHAPTER ONE · HOW IT STARTED</span>
+
+        <h2>Two paths, one little story.</h2>
+
+        <p class="section-subtitle">
+            Maybe the most beautiful things begin unexpectedly.
+        </p>
+
+        <div class="story-card">
+
+            <div class="story-image">
+                <img src="images/memory1.jpg" alt="A special memory">
+            </div>
+
+            <div class="story-text">
+
+                <span class="story-small">SOMEWHERE IN OUR UNIVERSITY DAYS</span>
+
+                <h3>From the Same Lecture Room to Forever 🎀..</h3>
+
+                <p>
+                    A little surprise for you, my love… 🤍
+
+Who would have thought that two people sitting in the same lecture room, following the same combinations, would eventually become such a special part of each other's lives?
+
+We had only a little time together between lectures, little conversations, small moments and those ordinary university days that somehow became so special to me.
+
+But after our third year, things started changing. You had your CS lectures to attend on your own, and I had to go to mine alone too. The little routine of being in the same place, sharing the same university days, slowly became different.
+
+Sometimes, honestly, it makes me a little sad. I miss those days when we could see each other more easily, when spending even a little time together felt so natural.
+
+But look at us today. Even though our lecture rooms, schedules and daily routines have changed, we're still here. Still together. Still making time for each other in our own little ways.
+
+Maybe we don't get to spend every university day side by side anymore, but I hope we never stop finding our way back to each other.
+
+And someday, when we look back at these university days, I hope we'll smile at how our little story started in the same lecture room. 
+
+Different lecture rooms, different paths, but still the same two hearts.
+
+I love you. Here's to us, and to all the little moments we haven't lived yet. ♡
+                </p>
+
+                <span class="story-signature">And that's where our little story began. ♡</span>
+
+            </div>
+
+        </div>
+
+        <div class="story-bottom">
+            "Different paths, one unexpected connection."
+        </div>
+
+    </section>
+
+
+    <!-- LIVE COUNTER -->
+    <section class="counter-section section" id="counter">
+
+        <span class="eyebrow">EVERY LITTLE SECOND MATTERS</span>
+
+        <h2>Look how far we've come...</h2>
+
+        <p class="section-subtitle">
+            Time keeps moving, but some moments stay with us.
+        </p>
+
+        <div class="counter-card">
+
+            <div class="counter-heart">♡</div>
+
+            <div class="counter-grid">
+
+                <div>
+                    <strong id="days">0</strong>
+                    <span>DAYS</span>
+                </div>
+
+                <div>
+                    <strong id="hours">0</strong>
+                    <span>HOURS</span>
+                </div>
+
+                <div>
+                    <strong id="minutes">0</strong>
+                    <span>MINUTES</span>
+                </div>
+
+                <div>
+                    <strong id="seconds">0</strong>
+                    <span>SECONDS</span>
+                </div>
+
+            </div>
+
+            <p class="counter-caption">And still counting... ♡</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- MEMORIES: EXACTLY 7 PHOTOS -->
+    <section class="memories-section section" id="memories">
+
+        <span class="eyebrow">CHAPTER TWO · OUR LITTLE MOMENTS</span>
+
+        <h2>A few pieces of us.</h2>
+
+        <p class="section-subtitle">
+            We may not have many, but every little memory is special.
+        </p>
+
+        <div class="memory-wall">
+
+            <div class="memory-card" onclick="openMemory(0)">
+                <img src="images/memory1.jpg" alt="Memory 1">
+                <div class="memory-caption">
+                    <span>01 · THE BEGINNING</span>
+                    <p>Where our paths crossed ♡</p>
+                </div>
+            </div>
+
+            <div class="memory-card" onclick="openMemory(1)">
+                <img src="images/memory2.jpg" alt="Memory 2">
+                <div class="memory-caption">
+                    <span>02 · A LITTLE MOMENT</span>
+                    <p>One to remember.</p>
+                </div>
+            </div>
+
+            <div class="memory-card" onclick="openMemory(2)">
+                <img src="images/memory3.jpg" alt="Memory 3">
+                <div class="memory-caption">
+                    <span>03 · MY FAVOURITE</span>
+                    <p>A little piece of happiness.</p>
+                </div>
+            </div>
+
+            <div class="memory-card" onclick="openMemory(3)">
+                <img src="images/memory4.jpg" alt="Memory 4">
+                <div class="memory-caption">
+                    <span>04 · JUST US</span>
+                    <p>Nothing fancy, just us.</p>
+                </div>
+            </div>
+
+            <div class="memory-card" onclick="openMemory(4)">
+                <img src="images/memory5.jpg" alt="Memory 5">
+                <div class="memory-caption">
+                    <span>05 · A HAPPY DAY</span>
+                    <p>One of those little moments.</p>
+                </div>
+            </div>
+
+            <div class="memory-card" onclick="openMemory(5)">
+                <img src="images/memory6.jpg" alt="Memory 6">
+                <div class="memory-caption">
+                    <span>06 · ANOTHER CHAPTER</span>
+                    <p>A memory to keep close.</p>
+                </div>
+            </div>
+
+            <div class="memory-card memory-last" onclick="openMemory(6)">
+                <img src="images/memory7.jpg" alt="Memory 7">
+                <div class="memory-caption">
+                    <span>07 · MORE TO COME</span>
+                    <p>Our story is still growing. ♡</p>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="gallery-note">
+            Seven little frames, countless feelings. ♡
+        </p>
+
+    </section>
+
+
+    <!-- MEMORY POPUP -->
+    <div class="modal" id="memoryModal">
+
+        <div class="modal-content memory-modal">
+
+            <button class="close-btn" onclick="closeModal('memoryModal')">×</button>
+
+            <img id="modalImage" src="" alt="Our memory">
+
+            <p id="modalCaption"></p>
+
+        </div>
+
+    </div>
+
+
+    <!-- OPEN WHEN LETTERS -->
+    <section class="letters-section section" id="letters">
+
+        <span class="eyebrow">CHAPTER THREE · LITTLE LETTERS</span>
+
+        <h2>For you, whenever you need them.</h2>
+
+        <p class="section-subtitle">
+            Some words are meant for particular moments.
+        </p>
+
+        <div class="letters-grid">
+
+            <button class="letter-card" onclick="openLetter(0)">
+                <span class="letter-icon">💌</span>
+                <span class="letter-title">Open when you miss me</span>
+                <span class="letter-small">A little reminder of us</span>
+            </button>
+
+            <button class="letter-card" onclick="openLetter(1)">
+                <span class="letter-icon">🌷</span>
+                <span class="letter-title">Open when you're sad</span>
+                <span class="letter-small">A little sunshine for you</span>
+            </button>
+
+            <button class="letter-card" onclick="openLetter(2)">
+                <span class="letter-icon">🧸</span>
+                <span class="letter-title">Open when you need a smile</span>
+                <span class="letter-small">Remember our silly moments</span>
+            </button>
+
+            <button class="letter-card" onclick="openLetter(3)">
+                <span class="letter-icon">🌙</span>
+                <span class="letter-title">Open before you sleep</span>
+                <span class="letter-small">One last thought for tonight</span>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- LETTER POPUP -->
+    <div class="modal" id="letterModal">
+
+        <div class="modal-content letter-modal">
+
+            <button class="close-btn" onclick="closeModal('letterModal')">×</button>
+
+            <span class="letter-modal-icon">♡</span>
+
+            <h3 id="letterHeading"></h3>
+
+            <p id="letterMessage"></p>
+
+            <span class="letter-signature">With love, always ♡</span>
+
+        </div>
+
+    </div>
+
+
+    <!-- HIDDEN MESSAGE -->
+    <section class="secret-section section">
+
+        <span class="eyebrow">PSST... ONE MORE THING</span>
+
+        <h2>There's something hidden here.</h2>
+
+        <p class="section-subtitle">
+            A little secret, just for you.
+        </p>
+
+        <div class="secret-box">
+
+            <div class="secret-heart" onclick="revealSecret()">♡</div>
+
+            <p>Some things are better discovered...</p>
+
+            <button class="secret-btn" onclick="revealSecret()">
+                Tap to discover your secret
+            </button>
+
+            <div class="secret-message" id="secretMessage">
+
+                <h3>One little truth...</h3>
+
+                <p>
+                    Out of all the people in this world,
+                    I'm glad I got to meet you.
+
+                    We started as two people
+                    following different paths.
+
+                    And somehow, our paths crossed.
+
+                    I hope you never forget
+                    that your presence in my life
+                    means more than you know.
+
+                    Here's to all the moments
+                    we haven't made yet.
+
+                    I love you. ♡
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- NEW YEAR 2027 -->
+    <section class="newyear-section section" id="newyear">
+
+        <div class="newyear-stars">✧　✦　✧　✦　✧</div>
+
+        <span class="eyebrow">CHAPTER FOUR · WELCOME 2027</span>
+
+        <h2>Our second New Year together.</h2>
+
+        <p class="newyear-intro">
+            Another year. Another chapter.
+            Still my favourite person.
+        </p>
+
+        <div class="newyear-card">
+
+            <div class="newyear-decoration">Hello, 2027 ♡</div>
+
+            <p>
+                Here we are again...
+
+                A new year, another chapter,
+                and our second New Year together.
+
+                When I think about us,
+                I realise that we may not have
+                a hundred photographs or thousands
+                of memories to look back on.
+
+                We haven't experienced everything.
+                There are still so many places to visit,
+                things to try, photographs to take
+                and stories to create.
+
+                But I don't think the number of memories
+                makes a story special.
+
+                Sometimes even the smallest moments
+                mean more than we can explain.
+
+                And I am grateful for the little
+                pieces of our story that brought us here.
+
+                Remember how we were in the same
+                lecture room, but following two
+                different paths?
+
+                Life is funny sometimes.
+                Who would have thought that two people
+                with completely different journeys
+                would find their way to each other?
+
+                I don't know exactly what 2027 has
+                waiting for us.
+
+                But I hope it brings us more reasons
+                to smile, more little adventures,
+                more random conversations,
+                more photographs and more memories
+                that one day we'll look back on
+                and smile about.
+
+                This year, I don't wish for a perfect story.
+
+                I just hope we keep writing ours.
+
+            </p>
+
+        </div>
+
+        <button class="reveal-btn" onclick="revealNewYear()">
+            One last thing I want you to know ♡
+        </button>
+
+        <div class="final-reveal" id="finalReveal">
+
+            <div class="firework">✦</div>
+
+            <h3>To the person I found along the way...</h3>
+
+            <p>
+                If I could go back to that lecture room
+                and tell those two people something,
+                I would tell them that one day,
+                their different paths would lead
+                to a story neither of them expected.
+
+                And I'm really glad they did.
+
+                Thank you for becoming part
+                of my little world.
+
+                We might still have so much
+                to experience together.
+
+                So let's make 2027 a year
+                filled with little moments
+                that become our favourite memories.
+
+                Happy New Year, my love.
+
+                Here's to our second New Year
+                and to all the chapters still waiting for us.
+
+            </p>
+
+            <div class="final-heart">♡</div>
+
+            <h4>I'd love to keep choosing us. 💗</h4>
+
+            <p class="final-small">
+                Two different paths. One beautiful little story.
+            </p>
+
+            <div class="firework">✧</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-heart">♡</div>
+
+        <h2>Our story doesn't end here.</h2>
+
+        <p>
+            Seven little frames.
+            A thousand feelings.
+            And so many more chapters to come.
+        </p>
+
+        <p class="footer-signature">
+            Made with all my love, just for you.
+        </p>
+
+        <span class="copyright">
+            OUR LITTLE WORLD · 2027
+        </span>
+
+        <a href="#home" class="back-top">Back to the beginning ↑</a>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
